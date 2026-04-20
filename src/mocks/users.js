@@ -1,0 +1,38 @@
+export const users = [
+  {
+    id: '1',
+    username: 'usuario@relatos.com',
+    password: '1234',
+    name: 'Alma Valer',
+    avatar: 'https://i.ibb.co/prx1R06m/perrito.jpg',
+    memberSince: '2023-03-15',
+    address: 'Arequia, Perú',
+  },
+  {
+    id: '2',
+    username: 'pool@relatos.com',
+    password: 'abcd',
+    name: 'Pool Mendoza',
+    avatar: 'https://i.pravatar.cc/150?img=12',
+    memberSince: '2023-07-22',
+    address: 'Lima, Perú',
+  },
+  {
+    id: '3',
+    username: 'alma@relatos.com',
+    password: 'pass123',
+    name: 'Alex Cordova',
+    avatar: 'https://i.pravatar.cc/150?img=32',
+    memberSince: '2024-01-10',
+    address: 'Arequipa,Peru',
+  },
+  {
+    id: '4',
+    username: 'mary@relatos.com',
+    password: 'pass123',
+    name: 'Mary Quispe',
+    avatar: 'https://i.pravatar.cc/150?img=32',
+    memberSince: '2024-01-10',
+    address: 'Arequipa,Peru',
+  },
+]

@@ -1,0 +1,126 @@
+.order-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  transition: box-shadow 0.2s;
+}
+
+.order-item:hover {
+  box-shadow: var(--shadow);
+}
+
+.order-item__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.order-item__id {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+  font-family: monospace;
+}
+
+.order-item__status {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status--delivered {
+  background: #d5f5e3;
+  color: #1e8449;
+}
+
+.status--shipping {
+  background: #d6eaf8;
+  color: #1a5276;
+}
+
+.status--processing {
+  background: #fef9e7;
+  color: #7d6608;
+}
+
+.status--pending {
+  background: #f9ebea;
+  color: #922b21;
+}
+
+.order-item__body {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px dashed var(--border);
+}
+
+.order-item__detail {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.order-item__label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-light);
+  font-weight: 600;
+}
+
+.order-item__value {
+  font-size: 0.9rem;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.order-item__total {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.order-item__books {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.order-item__book {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+}
+
+.order-item__book-title {
+  flex: 1;
+  color: var(--text-light);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.order-item__book-qty {
+  color: var(--text-light);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.order-item__book-price {
+  color: var(--text);
+  font-weight: 600;
+  flex-shrink: 0;
+  min-width: 55px;
+  text-align: right;
+}
